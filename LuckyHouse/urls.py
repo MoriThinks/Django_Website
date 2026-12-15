@@ -16,7 +16,10 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
-
+from LuckyHouse.views import httptest
+from LuckyHouse.views import jsontest
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('httptest/', httptest),
+    path('jsontest/', jsontest),
 ]
