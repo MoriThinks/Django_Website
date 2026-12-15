@@ -1,4 +1,4 @@
-asgiref
-Django>3.2,<3.3
-pytz
-sqlparse
+asgiref==3.13.0
+Django==6.1.4
+pytz==2026.6
+sqlparse==0.6.1
