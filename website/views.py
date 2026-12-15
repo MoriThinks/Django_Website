@@ -5,11 +5,11 @@ from django.http import HttpResponse, JsonResponse
 
 
 def index_view(request):
-    return HttpResponse('<h1>HOMEPAGE</h1>')
+    return render(request, 'website/index.html')
 
 def about_view(request):
-    return HttpResponse('<h1>about page</h1>')
+    return render(request, ('website/about.html'))
 
 def contact_view(request):
-    return HttpResponse('<h1>contact us</h1>') 
+    return  render(request, 'website/contact.html')
                     
