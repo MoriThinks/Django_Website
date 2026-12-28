@@ -7,5 +7,5 @@ urlpatterns = [
     
     path('',blog_view,name='blog'),
     path('single',blog_single,name='single'),
-    path('test',test,name='test'),
+    path('post-<int:pid>',test,name='test'),
 ]
