@@ -12,7 +12,7 @@
 							<h1 class="text-white">
 								{{post.title}}				
 							</h1>	
-							<p class="text-white link-nav"><a href="{%url 'website:index'%}">Home </a>  <span class="lnr lnr-arrow-right"></span><a href="{% url 'blog:blog'%}">Blog </a> <span class="lnr lnr-arrow-right"></span> <a href="blog-single.html"> {{post.title}}</a></p>
+							<p class="text-white link-nav"><a href="{%url 'website:index'%}">Home </a>  <span class="lnr lnr-arrow-right"></span><a href="{% url 'blog:blog'%}">Blog </a> <span class="lnr lnr-arrow-right"></span> <a href="{%url 'blog:single' pid=post.id %}"> {{post.title}}</a></p>
 						</div>	
 					</div>
 				</div>
